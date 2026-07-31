@@ -1,0 +1,5 @@
+Triggering GH Pages deployment
+
+This empty file was committed to force GitHub Actions to run the `deploy-pages` workflow and publish the repo to the `gh-pages` branch.
+
+Timestamp (UTC): 2026-07-31T00:44:00Z
